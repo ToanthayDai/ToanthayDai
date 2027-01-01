@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOÁN 10 — THPT HỒ THỊ BI, TP. HỒ CHÍ MINH — CUỐI KỲ 1 2026–2027 (mã đề 2493, nguồn TOANMATH) - Luyện tập</title>
+<style>:root{--m:#1d6fb8}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="luyen-tap">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>TOÁN 10 — THPT HỒ THỊ BI, TP. HỒ CHÍ MINH — CUỐI KỲ 1 2026–2027 (mã đề 2493, nguồn TOANMATH)</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="A"><header><span class="so">Câu 1</span></header><div class="de">Thời gian hoàn thành một bài tập Toán của $6$ học sinh trong một nhóm lần lượt là: $9$; $4$; $5$; $11$; $2$; $7$ (đơn vị: phút). Trung vị của mẫu số liệu trên bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$6$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$7$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$5$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$8$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Sắp xếp mẫu số liệu theo thứ tự không giảm: $2$; $4$; $5$; $7$; $9$; $11$. Mẫu có $6$ giá trị nên trung vị là trung bình cộng của hai giá trị chính giữa: $M_e=\dfrac{5+7}{2}=6$.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="B"><header><span class="so">Câu 2</span></header><div class="de">Cho tam giác đều $ABC$ có cạnh bằng $4$. Độ dài của vectơ $\vec{AB}-\vec{AC}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$0$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$4$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$4\sqrt{3}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$2\sqrt{3}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $|\vec{AB}-\vec{AC}|=|\vec{CB}|=CB=4$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="A"><header><span class="so">Câu 3</span></header><div class="de">Cho ba điểm phân biệt $A$, $B$, $C$ thẳng hàng sao cho điểm $B$ nằm giữa hai điểm $A$ và $C$. Cặp vectơ nào sau đây cùng hướng?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\vec{AB}$ và $\vec{AC}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\vec{BA}$ và $\vec{BC}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\vec{AB}$ và $\vec{CB}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\vec{AC}$ và $\vec{CB}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vì $B$ nằm giữa $A$ và $C$ nên $B$ và $C$ nằm cùng phía đối với $A$. Do đó $\vec{AB}$ và $\vec{AC}$ cùng hướng.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="C"><header><span class="so">Câu 4</span></header><div class="de">Cho hình bình hành $MNPQ$. Vectơ $\vec{NM}+\vec{NP}$ bằng với vectơ nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\vec{PM}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\vec{MP}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\vec{NQ}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\vec{QN}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Theo quy tắc hình bình hành, ta có $\vec{NM}+\vec{NP}=\vec{NQ}$.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="B"><header><span class="so">Câu 5</span></header><div class="de">Trong một mẫu số liệu, tứ phân vị thứ hai $Q_2$ luôn bằng số đặc trưng nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>Mốt</span></button><button type="button" class="p" data-k="B"><b>B</b><span>Trung vị</span></button><button type="button" class="p" data-k="C"><b>C</b><span>Khoảng tứ phân vị</span></button><button type="button" class="p" data-k="D"><b>D</b><span>Số trung bình</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tứ phân vị thứ hai $Q_2$ chính là trung vị của mẫu số liệu.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="B"><header><span class="so">Câu 6</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(2;-3)$ và $B(-1;4)$. Tọa độ của vectơ $\vec{AB}$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(-3;1)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(-3;7)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(3;-7)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(1;1)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $\vec{AB}=(-1-2;4-(-3))=(-3;7)$.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="D"><header><span class="so">Câu 7</span></header><div class="de">Một mẫu số liệu có độ lệch chuẩn $s=4$. Phương sai của mẫu số liệu đó bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$8$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$2$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$4$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$16$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Phương sai của mẫu số liệu là $s^2=4^2=16$.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="D"><header><span class="so">Câu 8</span></header><div class="de">Cho hai vectơ $\vec{a}$ và $\vec{b}$ đều khác vectơ-không và ngược hướng. Góc giữa hai vectơ $\vec{a}$ và $\vec{b}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$0^\circ$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$90^\circ$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$120^\circ$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$180^\circ$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Hai vectơ khác vectơ-không và ngược hướng thì góc giữa chúng bằng $180^\circ$.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="B"><header><span class="so">Câu 9</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho ba điểm $A(1;-2)$, $B(3;2)$ và $C(m;4)$. Tìm giá trị của tham số $m$ để ba điểm $A$, $B$, $C$ thẳng hàng.</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$m=13$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$m=4$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$m=-11$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$m=2$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $\vec{AB}=(2;4)$, $\vec{AC}=(m-1;6)$. Ba điểm $A$, $B$, $C$ thẳng hàng khi và chỉ khi $\vec{AB}$ và $\vec{AC}$ cùng phương, tức là $\dfrac{m-1}{2}=\dfrac{6}{4}$, suy ra $m-1=3$, $m=4$.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="A"><header><span class="so">Câu 10</span></header><div class="de">Chiều dài của một cây cầu được đo và ghi lại là $l=1428{,}37\pm0{,}03$ (m). Số quy tròn của số gần đúng $1428{,}37$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$1428{,}4$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$1428{,}3$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$1429$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$1428$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Độ chính xác $d=0{,}03$ thỏa mãn $0{,}01&lt;0{,}03&lt;0{,}1$ nên ta quy tròn số gần đúng $1428{,}37$ đến hàng phần mười. Số quy tròn là $1428{,}4$.</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="C"><header><span class="so">Câu 11</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho vectơ $\vec{HT}=2\vec{j}-7\vec{i}$. Tọa độ của vectơ $\vec{HT}$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(-2;7)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(7;2)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(-7;2)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(2;-7)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $\vec{HT}=2\vec{j}-7\vec{i}=-7\vec{i}+2\vec{j}$ nên $\vec{HT}=(-7;2)$.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="D"><header><span class="so">Câu 12</span></header><div class="de">Khối lượng của một gói cà phê được ghi trên bao bì là $250\pm4$ (g). Khối lượng đúng $\overline{m}$ (tính theo gam) của gói cà phê đó thuộc đoạn nào sau đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$[250;254]$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$[248;252]$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$[246;250]$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$[246;254]$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Khối lượng đúng $\overline{m}$ thỏa mãn $250-4\le\overline{m}\le250+4$, tức là $246\le\overline{m}\le254$. Vậy $\overline{m}$ thuộc đoạn $[246;254]$.</div></section>
+<section class="cau" id="c13" data-n="13" data-loai="mc" data-da="C"><header><span class="so">Câu 13</span></header><div class="de">Cho tam giác $ABC$ vuông cân tại $A$ có $AB=6$. Tích vô hướng $\vec{AB}\cdot\vec{BC}$ bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$36\sqrt{2}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$0$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$-36$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$36$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tam giác $ABC$ vuông tại $A$ nên $\vec{AB}\cdot\vec{AC}=0$. Ta có $\vec{AB}\cdot\vec{BC}=\vec{AB}\cdot(\vec{AC}-\vec{AB})=\vec{AB}\cdot\vec{AC}-AB^2=0-6^2=-36$.</div></section>
+<section class="cau" id="c14" data-n="14" data-loai="mc" data-da="D"><header><span class="so">Câu 14</span></header><div class="de">Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $M(-3;5)$ và $N(1;-7)$. Tọa độ trung điểm của đoạn thẳng $MN$ là</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(-2;-2)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(4;-12)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(2;-6)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(-1;-1)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tọa độ trung điểm của đoạn thẳng $MN$ là $\left(\dfrac{-3+1}{2};\dfrac{5+(-7)}{2}\right)=(-1;-1)$.</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="mc" data-da="A"><header><span class="so">Câu 15</span></header><div class="de">Một mẫu số liệu có các tứ phân vị lần lượt là $Q_1=12$, $Q_2=17$, $Q_3=25$. Khoảng tứ phân vị của mẫu số liệu đó bằng</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$13$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$5$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$37$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$8$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Khoảng tứ phân vị là $\Delta_Q=Q_3-Q_1=25-12=13$.</div></section>
+<section class="cau" id="c16" data-n="16" data-loai="mc" data-da="C"><header><span class="so">Câu 16</span></header><div class="de">Cho hình vuông $ABCD$ có tâm $O$. Khẳng định nào sau đây sai?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$|\vec{OD}|=|\vec{OB}|$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\vec{OA}=\vec{CO}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\vec{BO}=\vec{DO}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$|\vec{AB}|=|\vec{CD}|$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vì $O$ là tâm hình vuông $ABCD$ nên $O$ là trung điểm của $AC$ và $BD$. Do đó $\vec{OA}=\vec{CO}$ và $|\vec{OD}|=|\vec{OB}|$. Ngoài ra $AB=CD$ nên $|\vec{AB}|=|\vec{CD}|$. Hai vectơ $\vec{BO}$ và $\vec{DO}$ ngược hướng nên không bằng nhau. Vậy khẳng định $\vec{BO}=\vec{DO}$ sai.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c17" data-n="17" data-loai="tf" data-da="SDSD"><header><span class="so">Câu 1</span></header><div class="de">Số lượt học sinh mượn sách mỗi ngày tại thư viện một trường THPT trong $10$ ngày hoạt động liên tiếp được thống kê ở bảng sau:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td><b>Ngày</b></td><td>$1$</td><td>$2$</td><td>$3$</td><td>$4$</td><td>$5$</td><td>$6$</td><td>$7$</td><td>$8$</td><td>$9$</td><td>$10$</td></tr><tr><td><b>Số lượt mượn</b></td><td>$28$</td><td>$24$</td><td>$32$</td><td>$26$</td><td>$48$</td><td>$28$</td><td>$22$</td><td>$34$</td><td>$30$</td><td>$28$</td></tr></table></span>
+</div></div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Nếu loại bỏ giá trị bất thường của mẫu số liệu trên thì khoảng tứ phân vị của mẫu số liệu mới giảm đi so với ban đầu</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Mốt của mẫu số liệu trên là $28$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Khoảng biến thiên của mẫu số liệu trên là $R=24$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Tứ phân vị thứ ba của mẫu số liệu trên là $Q_3=32$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Sắp xếp mẫu số liệu theo thứ tự không giảm: $22$; $24$; $26$; $28$; $28$; $28$; $30$; $32$; $34$; $48$. Mẫu có $10$ giá trị nên $Q_1$ là trung vị của $5$ giá trị đầu, $Q_3$ là trung vị của $5$ giá trị cuối. Suy ra $Q_1=26$, $Q_3=32$.
+<ul><li><b>a) Mệnh đề sai.</b> Khoảng tứ phân vị của mẫu số liệu ban đầu là $\Delta_Q=32-26=6$. Ta có $Q_1-1{,}5\Delta_Q=26-9=17$ và $Q_3+1{,}5\Delta_Q=32+9=41$ nên giá trị bất thường của mẫu là $48$. Loại bỏ giá trị $48$, ta được mẫu số liệu mới gồm $9$ giá trị: $22$; $24$; $26$; $28$; $28$; $28$; $30$; $32$; $34$. Khi đó $Q_1'=\dfrac{24+26}{2}=25$, $Q_3'=\dfrac{30+32}{2}=31$ nên $\Delta_Q'=31-25=6$. Vậy khoảng tứ phân vị của mẫu số liệu mới không thay đổi so với ban đầu.
+</li><li><b>b) Mệnh đề đúng.</b> Giá trị $28$ xuất hiện nhiều nhất ($3$ lần) nên mốt của mẫu số liệu là $28$.
+</li><li><b>c) Mệnh đề sai.</b> Khoảng biến thiên của mẫu số liệu là $R=48-22=26$.
+</li><li><b>d) Mệnh đề đúng.</b> Theo kết quả trên, tứ phân vị thứ ba là $Q_3=32$.
+</li></ul></div></section>
+<section class="cau" id="c18" data-n="18" data-loai="tf" data-da="DDSS"><header><span class="so">Câu 2</span></header><div class="de">Cho hình chữ nhật $ABCD$ có $AB=3a$, $AD=4a$ ($a&gt;0$). Gọi $M$ là trung điểm của cạnh $BC$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Gọi $E$ là điểm thỏa mãn $\vec{EA}+2\vec{EM}+\vec{ED}=\vec{0}$. Khi đó, $E$ là tâm đường tròn ngoại tiếp hình chữ nhật $ABCD$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Hai vectơ $\vec{AB}$ và $\vec{DC}$ cùng hướng</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> $\vec{MB}-\vec{MC}=\vec{0}$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> $|\vec{AB}+\vec{AD}|=7a$</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $O$ là giao điểm của $AC$ và $BD$. Khi đó $O$ là tâm đường tròn ngoại tiếp hình chữ nhật $ABCD$ và là trung điểm của $AC$, $BD$.
+<ul><li><b>a) Mệnh đề đúng.</b> Vì $M$ là trung điểm của $BC$ nên $2\vec{EM}=\vec{EB}+\vec{EC}$. Ta có $\vec{EA}+2\vec{EM}+\vec{ED}=\vec{0}$ hay $(\vec{EA}+\vec{EC})+(\vec{EB}+\vec{ED})=\vec{0}$, tức là $2\vec{EO}+2\vec{EO}=\vec{0}$, suy ra $\vec{EO}=\vec{0}$. Do đó $E$ trùng với $O$. Vậy $E$ là tâm đường tròn ngoại tiếp hình chữ nhật $ABCD$.
+</li><li><b>b) Mệnh đề đúng.</b> Vì $ABCD$ là hình chữ nhật nên $\vec{AB}=\vec{DC}$. Do đó hai vectơ $\vec{AB}$ và $\vec{DC}$ cùng hướng.
+</li><li><b>c) Mệnh đề sai.</b> Ta có $\vec{MB}-\vec{MC}=\vec{CB}\ne\vec{0}$.
+</li><li><b>d) Mệnh đề sai.</b> Theo quy tắc hình bình hành, ta có $\vec{AB}+\vec{AD}=\vec{AC}$. Suy ra $|\vec{AB}+\vec{AD}|=AC=\sqrt{AB^2+BC^2}=\sqrt{(3a)^2+(4a)^2}=5a$.
+</li></ul></div></section>
+<h2 class="phan">PHẦN III. Tự luận</h2>
+<section class="cau" id="c19" data-n="19" data-loai="tl" data-da=""><header><span class="so">Câu 1</span></header><div class="de"><i>(1,0 điểm)</i> Kiểm tra khối lượng của một số quả măng cụt trong một lô hàng được kết quả như sau (đơn vị: gam):
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>$85$</td><td>$82$</td><td>$84$</td><td>$83$</td><td>$80$</td><td>$82$</td><td>$84$</td><td>$85$</td></tr></table></span>
+</div>
+a) Tính khối lượng trung bình các quả măng cụt trong lô hàng trên.<br>b) Tính khoảng tứ phân vị của khối lượng các quả măng cụt trong lô hàng trên.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Khối lượng trung bình của các quả măng cụt là $\overline{x}=\dfrac{85+82+84+83+80+82+84+85}{8}=\dfrac{665}{8}=83{,}125$ (gam).<br>b) Sắp xếp mẫu số liệu theo thứ tự không giảm: $80$; $82$; $82$; $83$; $84$; $84$; $85$; $85$. Mẫu có $8$ giá trị nên $Q_1$ là trung vị của $4$ giá trị đầu, $Q_3$ là trung vị của $4$ giá trị cuối. Ta có $Q_1=\dfrac{82+82}{2}=82$ và $Q_3=\dfrac{84+85}{2}=84{,}5$. Vậy khoảng tứ phân vị là $\Delta_Q=Q_3-Q_1=84{,}5-82=2{,}5$ (gam).</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="tl" data-da=""><header><span class="so">Câu 2</span></header><div class="de"><i>(2,0 điểm)</i> Cho tam giác $ABC$ và điểm $M$ thỏa $\vec{MB}+3\vec{MC}=\vec{0}$.<br>a) Phân tích $\vec{AM}$ theo hai vectơ $\vec{AB}$ và $\vec{AC}$.<br>b) Gọi $I$ là trung điểm đoạn $AB$. Lấy hai điểm $J$, $H$ sao cho $\vec{AJ}=\dfrac{2}{3}\vec{AC}$ và $\vec{IH}=k\vec{IJ}$ ($k\in\mathbb{R}$, $k\ne0$). Tìm $k$ để ba điểm $A$, $H$, $M$ thẳng hàng.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> a) Ta có $\vec{MB}+3\vec{MC}=\vec{0}$, tức là $(\vec{AB}-\vec{AM})+3(\vec{AC}-\vec{AM})=\vec{0}$, suy ra $4\vec{AM}=\vec{AB}+3\vec{AC}$. Vậy $\vec{AM}=\dfrac{1}{4}\vec{AB}+\dfrac{3}{4}\vec{AC}$.<br>b) Vì $I$ là trung điểm của $AB$ nên $\vec{AI}=\dfrac{1}{2}\vec{AB}$. Ta có $\vec{IJ}=\vec{AJ}-\vec{AI}=\dfrac{2}{3}\vec{AC}-\dfrac{1}{2}\vec{AB}$. Suy ra $\vec{AH}=\vec{AI}+\vec{IH}=\vec{AI}+k\vec{IJ}=\dfrac{1}{2}\vec{AB}+k\left(\dfrac{2}{3}\vec{AC}-\dfrac{1}{2}\vec{AB}\right)=\dfrac{1-k}{2}\vec{AB}+\dfrac{2k}{3}\vec{AC}$.<br>Ba điểm $A$, $H$, $M$ thẳng hàng khi và chỉ khi có số thực $t$ sao cho $\vec{AH}=t\vec{AM}$, tức là $\dfrac{1-k}{2}\vec{AB}+\dfrac{2k}{3}\vec{AC}=\dfrac{t}{4}\vec{AB}+\dfrac{3t}{4}\vec{AC}$. Vì $\vec{AB}$ và $\vec{AC}$ không cùng phương nên $\heva{&amp;\dfrac{1-k}{2}=\dfrac{t}{4}\\&amp;\dfrac{2k}{3}=\dfrac{3t}{4}}$. Từ phương trình thứ nhất ta có $t=2(1-k)$. Thay vào phương trình thứ hai, ta được $\dfrac{2k}{3}=\dfrac{3(1-k)}{2}$, suy ra $4k=9-9k$, $k=\dfrac{9}{13}$ (thỏa mãn $k\ne0$). Vậy $k=\dfrac{9}{13}$.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="tl" data-da=""><header><span class="so">Câu 3</span></header><div class="de"><i>(1,0 điểm)</i> Trong hệ trục tọa độ $Oxy$, cho tam giác $ABC$ với $A(3;-2)$, $B(1;4)$, $C(-1;1)$. Tìm tọa độ hình chiếu vuông góc của $B$ lên $AC$.</div><textarea class="tl" rows="4" placeholder="Bài làm (tự luận, thầy cô chấm)"></textarea><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi $H(x;y)$ là hình chiếu vuông góc của $B$ lên đường thẳng $AC$. Ta có $\vec{AC}=(-4;3)$, $\vec{BH}=(x-1;y-4)$, $\vec{AH}=(x-3;y+2)$. Vì $BH\perp AC$ nên $\vec{BH}\cdot\vec{AC}=0$, suy ra $-4(x-1)+3(y-4)=0$ hay $-4x+3y=8$. Vì $H$ thuộc đường thẳng $AC$ nên $\vec{AH}$ và $\vec{AC}$ cùng phương, suy ra $\dfrac{x-3}{-4}=\dfrac{y+2}{3}$ hay $3x+4y=1$. Ta có hệ phương trình $\heva{&amp;-4x+3y=8\\&amp;3x+4y=1}$, suy ra $\heva{&amp;x=-\dfrac{29}{25}\\&amp;y=\dfrac{28}{25}}$. Vậy hình chiếu vuông góc của $B$ lên $AC$ là $H\left(-\dfrac{29}{25};\dfrac{28}{25}\right)$.</div></section>
+</main>
+<footer></footer>
+<script id="du-lieu" type="application/json">{"ban": "luyen-tap", "ma": "toan10-thpt-ho-thi-bi-tphcm-ck1", "ten": "TOÁN 10 — THPT HỒ THỊ BI, TP. HỒ CHÍ MINH — CUỐI KỲ 1 2026–2027 (mã đề 2493, nguồn TOANMATH)", "phut": 60, "gas": "", "tong": 6.0, "coTuLuan": true}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+</body>
+</html>
